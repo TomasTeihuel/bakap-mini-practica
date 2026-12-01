@@ -1,0 +1,15 @@
+# Compilación y configuración local
+.pio/
+__pycache__/
+.venv/
+.env
+*.pem
+*.key
+*_private.h
+secrets.h
+
+# Respaldos y archivos de pruebas locales
+*.enc
+*.part
+*.sql
+*.sql.zst
